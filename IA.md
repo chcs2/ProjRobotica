@@ -19,7 +19,7 @@ parcial, porque a saída da versão anterior não foi salva em arquivo.
 - **Ferramenta / modelo:** Claude (Anthropic), Sonnet 5.5
 - **Objetivo:** Verificar se as juntas do UR5 respondem a setJointTargetVelocity
 - **Pedido (resumo):** "Como testar o controle por velocidade pelo Python"
-- **O que veio:** script com startSimulation, velocidade 0,2 rad/s, time.sleep(2) e leitura da posição
+- **O que veio:** Script com startSimulation, velocidade 0,2 rad/s, time.sleep(2) e leitura da posição
 - **Estava correto?** Parcialmente
 - **Como verificaram:** Rodei o script e obtive q = 8,74 rad (esperado ≈ 0,4 rad). A IA propôs um diagnóstico em modo stepping imprimindo t, q e v; eu o rodei
 - **Intervenção:** no diagnóstico, v = 0,2 rad/s e q cresceu 0,1 rad a cada 0,5 s, então o controle por velocidade estava certo. O erro era usar sleep (tempo real) com o tempo do simulador, que avançou cerca de 44 s enquanto o Python esperava 2 s. Passei a usar o modo stepping (client.step()) em todos os scripts
