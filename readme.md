@@ -1,6 +1,6 @@
 # Projeto 2 - Cinemática e controle por velocidade do UR5
 
-Integrante: Cláudio Henrique da Costa Santos (20211850)
+Integrante: Cláudio Henrique da Costa Santos
 
 ## O robô e a aplicação
 UR5 (modelo do CoppeliaSim), aplicado a um cordão de solda / passe sobre uma bancada.
@@ -41,9 +41,9 @@ Rode sempre a partir da raiz do repositório (`python caminho/do/script.py`).
 `IA.md`. Não faz parte dos testes do projeto.
 
 Os três cenários:
-- **Cenário 1:** reta de 25 cm na direção +y a 0,10 m/s (perfil trapezoidal), orientação mantida, longe de singularidade.
-- **Cenário 2:** subida vertical até cerca de 1 mm da fronteira do espaço de trabalho (singularidade de cotovelo) e volta, a até 0,45 m/s, executada duas vezes: pseudo-inversa pura e DLS.
-- **Cenário 3:** cordão circular (R = 0,10 m, plano horizontal, 0,10 m/s, orientação mantida) em duas posições, A (bem dentro do alcance) e B (parte do círculo perto da base).
+- **Cenário 1:** Reta de 25 cm na direção +y a 0,10 m/s (perfil trapezoidal), orientação mantida, longe de singularidade.
+- **Cenário 2:** Subida vertical até cerca de 1 mm da fronteira do espaço de trabalho (singularidade de cotovelo) e volta, a até 0,45 m/s, executada duas vezes: pseudo-inversa pura e DLS.
+- **Cenário 3:** Cordão circular (R = 0,10 m, plano horizontal, 0,10 m/s, orientação mantida) em duas posições, A (bem dentro do alcance) e B (parte do círculo perto da base).
 
 Os cenários rodam em tempo real (de 3 a 7 s cada execução). Para rodar mais rápido, crie a planta com `PlantaSim(q0, DT, tempo_real=False)`.
 
@@ -168,7 +168,7 @@ a busca por sementes aleatórias achou 8 soluções distintas. O rótulo do ramo
 | 7 | (1, 1, -1) | -113,3; -70,6; 107,8; -164,8; -105,6; -33,0 | 0,029 |
 | 8 | (1, 1, 1) | -113,3; -95,2; 111,4; 36,1; 105,6; 147,0 | 0,031 |
 
-**Como o código escolhe uma:** a mais próxima da configuração atual (distância angular respeitando a periodicidade de 2π). Para uma
+**Como o código escolhe uma:** A mais próxima da configuração atual (distância angular respeitando a periodicidade de 2π). Para uma
 configuração atual perturbada em torno de `q`, escolheu a solução 4. Em outras poses aleatórias a busca achou 8 ou 4 soluções; não
 verifiquei se as poses com 4 realmente têm só 4. A IK não verifica colisão, e o simulador também não avisa.
 
