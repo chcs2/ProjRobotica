@@ -1,0 +1,13 @@
+Cenário 2 - configuração das juntas no início e no fim de cada execução (dados do modelo ideal (sem simulador))
+Colunas lidas de figuras/cenario2_*_ideal.csv: q1..q6 e sigma_min
+
+[pinv] q inicial = [ 0.3 -0.6  2.   0.4  0.9  0.3]
+[pinv] q final   = [ 0.3   -0.6    2.001  0.399  0.9    0.3  ]
+[pinv] q3 passou por zero (trocou de sinal)? não   |q3| mínimo = 0.028 rad em t = 1.10 s
+[pinv] sigma_min inicial = 0.125   final = 0.125
+
+[dls] q inicial = [ 0.3 -0.6  2.   0.4  0.9  0.3]
+[dls] q final   = [ 0.301 -0.6    2.     0.4    0.9    0.299]
+[dls] q3 passou por zero (trocou de sinal)? não   |q3| mínimo = 0.322 rad em t = 1.12 s
+[dls] sigma_min inicial = 0.125   final = 0.125
+

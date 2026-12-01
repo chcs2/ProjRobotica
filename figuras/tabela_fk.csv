@@ -1,0 +1,12 @@
+config,erro_pos_mm,erro_ori_graus
+home,0.02,0.0
+limite_min,0.02,0.0
+limite_max,0.02,0.0
+limite_misto,0.02,0.0
+aleatoria1,0.029,0.0
+aleatoria2,0.03,0.0
+aleatoria3,0.024,0.0
+aleatoria4,0.022,0.0
+aleatoria5,0.028,0.0
+aleatoria6,0.027,0.0
+aleatoria7,0.023,0.0

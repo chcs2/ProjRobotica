@@ -1,0 +1,3 @@
+numpy==2.5.5
+matplotlib==3.11.2
+coppeliasim-zmqremoteapi-client==2.0.4

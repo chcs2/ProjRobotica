@@ -1,0 +1,16 @@
+> solução 1/8 
+   ramo (-1, -1, -1):  erro de pose no simulador = 0.029 mm, 0.0000°
+> solução 2/8 
+   ramo (-1, -1, 1):  erro de pose no simulador = 0.025 mm, 0.0000°
+> solução 3/8 
+   ramo (-1, 1, -1):  erro de pose no simulador = 0.029 mm, 0.0000°
+> solução 4/8 
+   ramo (-1, 1, 1):  erro de pose no simulador = 0.031 mm, 0.0000°
+> solução 5/8 
+   ramo (1, -1, -1):  erro de pose no simulador = 0.031 mm, 0.0000°
+> solução 6/8 
+   ramo (1, -1, 1):  erro de pose no simulador = 0.027 mm, 0.0000°
+> solução 7/8 
+   ramo (1, 1, -1):  erro de pose no simulador = 0.029 mm, 0.0000°
+> solução 8/8 
+   ramo (1, 1, 1):  erro de pose no simulador = 0.031 mm, 0.0000°

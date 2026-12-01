@@ -1,0 +1,8 @@
+> 1 (sing_cotovelo_q3_0.png)
+cotovelo SINGULAR (q3 = 0): sigma_min = 8.192e-17   w = 0.000e+00
+
+> 2 (sing_cotovelo_perto_q3_035.png)
+cotovelo perto (q3 = 0,35): sigma_min = 5.752e-02   w = 1.446e-02
+
+> 3 (sing_cotovelo_dobrado_q3_20.png)
+cotovelo bem dobrado (q3 = 2,0): sigma_min = 1.247e-01   w = 2.834e-02
