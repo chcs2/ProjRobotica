@@ -8,7 +8,7 @@ A cena está em `simulacao/scene1.ttt`.
 
 ## Requisitos
 - Python 3.15.2
-- CoppeliaSim Edu 4.10.0 (rev. 0), 64 bits
+- CoppeliaSim Edu 4.10.0 (rev. 0), 64 bits on *https://www.coppeliarobotics.com/*
 - Instalar as bibliotecas: `pip install -r requirements.txt` (numpy, matplotlib e coppeliasim-zmqremoteapi-client)
 
 ## Antes de rodar os scripts que usam o simulador
